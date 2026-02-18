@@ -1,0 +1,18 @@
+{
+  "name": "m9-exercise3-mysqlblog",
+  "version": "1.0.0",
+  "description": "[](https://github.com/Mike-Innella/M9-API-Development-Labs#exercise-3-blog-backend-mysql)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.17.2",
+    "sequelize": "^6.37.7"
+  }
+}
